@@ -1,0 +1,917 @@
+
+Trainset ID: 1010
+Home station: Station_60
+Source station: Station_49
+Destination station: Station_30
+Speed: 72 km/h
+
+Railroad cars: 
+Car ID: 1069
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1076
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1073
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1074
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1075
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1068
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1070
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1071
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1072
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+Car ID: 1077
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 2072585 kg
+Maximum weight a locomotive can carry: 13521436 kg
+
+
+Trainset ID: 1007
+Home station: Station_16
+Source station: Station_28
+Destination station: Station_40
+Speed: 123 km/h
+
+Railroad cars: 
+Car ID: 1054
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 876406 kg
+Maximum weight a locomotive can carry: 10932857 kg
+Car ID: 1055
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 876406 kg
+Maximum weight a locomotive can carry: 10932857 kg
+Car ID: 1053
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 876406 kg
+Maximum weight a locomotive can carry: 10932857 kg
+Car ID: 1052
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 876406 kg
+Maximum weight a locomotive can carry: 10932857 kg
+Car ID: 1051
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 876406 kg
+Maximum weight a locomotive can carry: 10932857 kg
+
+
+Trainset ID: 1000
+Home station: Station_91
+Source station: Station_22
+Destination station: Station_72
+Speed: 71 km/h
+
+Railroad cars: 
+Car ID: 1003
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 869508 kg
+Maximum weight a locomotive can carry: 12493880 kg
+Car ID: 1000
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 869508 kg
+Maximum weight a locomotive can carry: 12493880 kg
+Car ID: 1001
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 869508 kg
+Maximum weight a locomotive can carry: 12493880 kg
+Car ID: 1004
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 869508 kg
+Maximum weight a locomotive can carry: 12493880 kg
+Car ID: 1002
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 869508 kg
+Maximum weight a locomotive can carry: 12493880 kg
+
+
+Trainset ID: 1001
+Home station: Station_79
+Source station: Station_93
+Destination station: Station_14
+Speed: 136 km/h
+
+Railroad cars: 
+Car ID: 1009
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1005
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1008
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1006
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1010
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1011
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+Car ID: 1007
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1129310 kg
+Maximum weight a locomotive can carry: 9572579 kg
+
+
+Trainset ID: 1002
+Home station: Station_33
+Source station: Station_63
+Destination station: Station_11
+Speed: 130 km/h
+
+Railroad cars: 
+Car ID: 1013
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1018
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1020
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1017
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1014
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1016
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1015
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1012
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1019
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+Car ID: 1021
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1362185 kg
+Maximum weight a locomotive can carry: 13697528 kg
+
+
+Trainset ID: 1003
+Home station: Station_17
+Source station: Station_24
+Destination station: Station_33
+Speed: 86 km/h
+
+Railroad cars: 
+Car ID: 1027
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+Car ID: 1023
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+Car ID: 1026
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+Car ID: 1024
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+Car ID: 1022
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+Car ID: 1025
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 488369 kg
+Maximum weight a locomotive can carry: 11840363 kg
+
+
+Trainset ID: 1004
+Home station: Station_1
+Source station: Station_3
+Destination station: Station_80
+Speed: 86 km/h
+
+Railroad cars: 
+Car ID: 1030
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1034
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1032
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1029
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1033
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1028
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+Car ID: 1031
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 535080 kg
+Maximum weight a locomotive can carry: 12316761 kg
+
+
+Trainset ID: 1005
+Home station: Station_64
+Source station: Station_85
+Destination station: Station_79
+Speed: 107 km/h
+
+Railroad cars: 
+Car ID: 1035
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1040
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1038
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1041
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1042
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1039
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1037
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+Car ID: 1036
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1395980 kg
+Maximum weight a locomotive can carry: 12975277 kg
+
+
+Trainset ID: 1006
+Home station: Station_35
+Source station: Station_53
+Destination station: Station_49
+Speed: 64 km/h
+
+Railroad cars: 
+Car ID: 1045
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1050
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1046
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1049
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1047
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1044
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1048
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+Car ID: 1043
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1771350 kg
+Maximum weight a locomotive can carry: 18423138 kg
+
+
+Trainset ID: 1008
+Home station: Station_79
+Source station: Station_26
+Destination station: Station_81
+Speed: 150 km/h
+
+Railroad cars: 
+Car ID: 1056
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 587938 kg
+Maximum weight a locomotive can carry: 15462352 kg
+Car ID: 1058
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 587938 kg
+Maximum weight a locomotive can carry: 15462352 kg
+Car ID: 1060
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 587938 kg
+Maximum weight a locomotive can carry: 15462352 kg
+Car ID: 1057
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 587938 kg
+Maximum weight a locomotive can carry: 15462352 kg
+Car ID: 1059
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 587938 kg
+Maximum weight a locomotive can carry: 15462352 kg
+
+
+Trainset ID: 1009
+Home station: Station_71
+Source station: Station_69
+Destination station: Station_69
+Speed: 62 km/h
+
+Railroad cars: 
+Car ID: 1062
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1065
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1067
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1064
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1061
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1066
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+Car ID: 1063
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1797265 kg
+Maximum weight a locomotive can carry: 15033844 kg
+
+
+Trainset ID: 1011
+Home station: Station_44
+Source station: Station_33
+Destination station: Station_24
+Speed: 114 km/h
+
+Railroad cars: 
+Car ID: 1079
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 912269 kg
+Maximum weight a locomotive can carry: 16828322 kg
+Car ID: 1080
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 912269 kg
+Maximum weight a locomotive can carry: 16828322 kg
+Car ID: 1078
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 912269 kg
+Maximum weight a locomotive can carry: 16828322 kg
+Car ID: 1081
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 912269 kg
+Maximum weight a locomotive can carry: 16828322 kg
+Car ID: 1082
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 912269 kg
+Maximum weight a locomotive can carry: 16828322 kg
+
+
+Trainset ID: 1012
+Home station: Station_10
+Source station: Station_6
+Destination station: Station_40
+Speed: 68 km/h
+
+Railroad cars: 
+Car ID: 1083
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1084
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1086
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1088
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1089
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1085
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+Car ID: 1087
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1942243 kg
+Maximum weight a locomotive can carry: 13990077 kg
+
+
+Trainset ID: 1013
+Home station: Station_81
+Source station: Station_83
+Destination station: Station_57
+Speed: 79 km/h
+
+Railroad cars: 
+Car ID: 1094
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+Car ID: 1091
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+Car ID: 1093
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+Car ID: 1092
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+Car ID: 1095
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+Car ID: 1090
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1669294 kg
+Maximum weight a locomotive can carry: 16900400 kg
+
+
+Trainset ID: 1014
+Home station: Station_12
+Source station: Station_45
+Destination station: Station_13
+Speed: 73 km/h
+
+Railroad cars: 
+Car ID: 1096
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1021305 kg
+Maximum weight a locomotive can carry: 15484612 kg
+Car ID: 1097
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1021305 kg
+Maximum weight a locomotive can carry: 15484612 kg
+Car ID: 1098
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1021305 kg
+Maximum weight a locomotive can carry: 15484612 kg
+Car ID: 1099
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1021305 kg
+Maximum weight a locomotive can carry: 15484612 kg
+Car ID: 1100
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1021305 kg
+Maximum weight a locomotive can carry: 15484612 kg
+
+
+Trainset ID: 1015
+Home station: Station_4
+Source station: Station_23
+Destination station: Station_68
+Speed: 155 km/h
+
+Railroad cars: 
+Car ID: 1107
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1108
+Type:Gaseous material car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1105
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1109
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1104
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1101
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1103
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1106
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+Car ID: 1102
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1248253 kg
+Maximum weight a locomotive can carry: 10106359 kg
+
+
+Trainset ID: 1016
+Home station: Station_86
+Source station: Station_21
+Destination station: Station_76
+Speed: 59 km/h
+
+Railroad cars: 
+Car ID: 1114
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 875646 kg
+Maximum weight a locomotive can carry: 12196790 kg
+Car ID: 1111
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 875646 kg
+Maximum weight a locomotive can carry: 12196790 kg
+Car ID: 1113
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 875646 kg
+Maximum weight a locomotive can carry: 12196790 kg
+Car ID: 1112
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 875646 kg
+Maximum weight a locomotive can carry: 12196790 kg
+Car ID: 1110
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 875646 kg
+Maximum weight a locomotive can carry: 12196790 kg
+
+
+Trainset ID: 1017
+Home station: Station_93
+Source station: Station_47
+Destination station: Station_83
+Speed: 53 km/h
+
+Railroad cars: 
+Car ID: 1118
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+Car ID: 1116
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+Car ID: 1120
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+Car ID: 1117
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+Car ID: 1115
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+Car ID: 1119
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1057505 kg
+Maximum weight a locomotive can carry: 13233247 kg
+
+
+Trainset ID: 1018
+Home station: Station_49
+Source station: Station_92
+Destination station: Station_46
+Speed: 91 km/h
+
+Railroad cars: 
+Car ID: 1126
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+Car ID: 1121
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+Car ID: 1122
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+Car ID: 1123
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+Car ID: 1125
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+Car ID: 1124
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 623765 kg
+Maximum weight a locomotive can carry: 14886797 kg
+
+
+Trainset ID: 1019
+Home station: Station_11
+Source station: Station_100
+Destination station: Station_0
+Speed: 46 km/h
+
+Railroad cars: 
+Car ID: 1134
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1129
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1131
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1128
+Type:Passenger car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1133
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1127
+Type:Basic freight car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1130
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+Car ID: 1132
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1176650 kg
+Maximum weight a locomotive can carry: 16277471 kg
+
+
+Trainset ID: 1020
+Home station: Station_68
+Source station: Station_87
+Destination station: Station_88
+Speed: 67 km/h
+
+Railroad cars: 
+Car ID: 1136
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 273347 kg
+Maximum weight a locomotive can carry: 12459371 kg
+Car ID: 1139
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 273347 kg
+Maximum weight a locomotive can carry: 12459371 kg
+Car ID: 1138
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 273347 kg
+Maximum weight a locomotive can carry: 12459371 kg
+Car ID: 1135
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 273347 kg
+Maximum weight a locomotive can carry: 12459371 kg
+Car ID: 1137
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 273347 kg
+Maximum weight a locomotive can carry: 12459371 kg
+
+
+Trainset ID: 1021
+Home station: Station_15
+Source station: Station_41
+Destination station: Station_85
+Speed: 163 km/h
+
+Railroad cars: 
+Car ID: 1146
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1143
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1145
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1140
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1144
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1141
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1142
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+Car ID: 1172
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 3365417 kg
+Maximum weight a locomotive can carry: 9182203 kg
+
+
+Trainset ID: 1022
+Home station: Station_0
+Source station: Station_48
+Destination station: Station_69
+Speed: 56 km/h
+
+Railroad cars: 
+Car ID: 1152
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+Car ID: 1149
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+Car ID: 1148
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+Car ID: 1150
+Type:Restaurant car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+Car ID: 1151
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+Car ID: 1147
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 661924 kg
+Maximum weight a locomotive can carry: 18343746 kg
+
+
+Trainset ID: 1023
+Home station: Station_87
+Source station: Station_81
+Destination station: Station_82
+Speed: 91 km/h
+
+Railroad cars: 
+Car ID: 1158
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1155
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1161
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1153
+Type:Baggage and mail car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1154
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1162
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1156
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1157
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1159
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+Car ID: 1160
+Type:Heavy freight car
+Total gross weight of all the railroad cars in the trainset: 1078809 kg
+Maximum weight a locomotive can carry: 9264164 kg
+
+
+Trainset ID: 1024
+Home station: Station_67
+Source station: Station_2
+Destination station: Station_75
+Speed: 48 km/h
+
+Railroad cars: 
+Car ID: 1165
+Type:Refrigerated Car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1166
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1169
+Type:Post office car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1167
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1171
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1168
+Type:Liquid material car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1170
+Type:Explosives car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1164
+Type:Liquid toxic material car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+Car ID: 1163
+Type:Toxic material car
+Total gross weight of all the railroad cars in the trainset: 1589828 kg
+Maximum weight a locomotive can carry: 17721588 kg
+
